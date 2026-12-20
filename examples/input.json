@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "destination": "Rio",
+      "parcel": "a",
+      "weight": 6,
+      "capacity": 10
+    },
+    {
+      "destination": "Rio",
+      "parcel": "b",
+      "weight": 4,
+      "capacity": 10
+    },
+    {
+      "destination": "Rio",
+      "parcel": "c",
+      "weight": 12,
+      "capacity": 10
+    }
+  ]
+}

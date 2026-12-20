@@ -1,0 +1,14 @@
+[
+  {
+    "destination": "Rio",
+    "oversize": "c"
+  },
+  {
+    "destination": "Rio",
+    "parcels": [
+      "a",
+      "b"
+    ],
+    "free": 0
+  }
+]
